@@ -515,6 +515,46 @@ a {
   opacity: 0.82;
 }
 
+.downloadItem {
+  display: grid;
+  gap: 5px;
+}
+
+.checksumRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(4, 7, 14, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.checksumValue {
+  font-size: 0.72rem;
+  color: var(--textMuted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.checksumCopyBtn {
+  border: 0;
+  background: transparent;
+  color: #7dd3fc;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 4px;
+  flex-shrink: 0;
+}
+
+.checksumCopyBtn:hover {
+  text-decoration: underline;
+}
+
 .appFootNote {
   margin-top: 16px;
   padding-top: 14px;

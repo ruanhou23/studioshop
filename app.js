@@ -163,10 +163,13 @@ function applyGitHubReleases(apps, releases) {
       }
 
       if (matchedAsset && isSafeUrl(matchedAsset.browser_download_url)) {
+        const rawDigest = typeof matchedAsset.digest === "string" ? matchedAsset.digest.trim() : "";
+        const sha256 = rawDigest.toLowerCase().startsWith("sha256:") ? rawDigest.slice(7) : rawDigest;
         nextDownloads[key] = {
           ...item,
           fileName: matchedAsset.name,
           size: formatBytes(matchedAsset.size) || item.size,
+          sha256: sha256 || item.sha256 || "",
           url: matchedAsset.browser_download_url,
         };
       } else {
@@ -258,7 +261,37 @@ function createDownloadControl(app, platformKey, item, isRecommended) {
   statusTag.textContent = ready ? "Tải xuống ↓" : "Sắp cập nhật";
 
   el.append(mainCol, statusTag);
-  return el;
+
+  const sha256 = typeof item.sha256 === "string" ? item.sha256.trim() : "";
+  if (!ready || !sha256) return el;
+
+  const wrapper = document.createElement("div");
+  wrapper.className = "downloadItem";
+  wrapper.appendChild(el);
+
+  const checksumRow = document.createElement("div");
+  checksumRow.className = "checksumRow";
+  const checksumCode = document.createElement("code");
+  checksumCode.className = "checksumValue";
+  checksumCode.title = `SHA-256: ${sha256}`;
+  checksumCode.textContent = `SHA-256: ${sha256.slice(0, 14)}…${sha256.slice(-10)}`;
+
+  const copyHashBtn = document.createElement("button");
+  copyHashBtn.type = "button";
+  copyHashBtn.className = "checksumCopyBtn";
+  copyHashBtn.textContent = "Copy SHA-256";
+  copyHashBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(sha256);
+      showToast(`Đã sao chép SHA-256 của ${item.fileName || app.name}.`);
+    } catch {
+      showToast("Không sao chép tự động được SHA-256.");
+    }
+  });
+
+  checksumRow.append(checksumCode, copyHashBtn);
+  wrapper.appendChild(checksumRow);
+  return wrapper;
 }
 
 function renderApps(apps, userOs) {
