@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ken Studio — Tải Ken Canvas &amp; Muse AI Batch Studio</title>
+    <meta
+      name="description"
+      content="Trang giới thiệu và tải chính thức Ken Canvas và Muse AI Batch Studio — bộ công cụ sáng tạo và sản xuất video AI chạy trực tiếp trên máy tính Windows & Linux."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/kenCanvasLogo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bgAura bgAuraLeft" aria-hidden="true"></div>
+    <div class="bgAura bgAuraRight" aria-hidden="true"></div>
+
+    <header class="siteHeader">
+      <div class="container headerInner">
+        <a class="brandLink" href="#top">
+          <img src="./assets/kenCanvasLogo.svg" alt="Ken Studio" class="brandIcon" />
+          <span class="brandName" id="brandName">Ken Studio</span>
+        </a>
+        <nav class="mainNav" aria-label="Điều hướng chính">
+          <a href="#apps">Ứng dụng</a>
+          <a href="#workflow">Kết hợp 2 app</a>
+          <a href="#install">Hướng dẫn cài</a>
+          <a href="#license">Bản quyền &amp; Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="heroSection">
+        <div class="container heroInner">
+          <div class="heroBadge" id="announcementBadge">
+            <span class="pulseDot" aria-hidden="true"></span>
+            <span>Đã sẵn sàng bản phát hành thương mại cho Windows &amp; Linux (.deb)</span>
+          </div>
+          <h1 class="heroTitle">
+            Sáng tạo &amp; sản xuất video AI
+            <span class="gradientText">chạy trực tiếp trên máy của bạn</span>
+          </h1>
+          <p class="heroSubtitle" id="brandTagline">
+            Bộ đôi ứng dụng desktop tối ưu cho người làm nội dung Việt Nam: thiết kế phân cảnh chuyên sâu với
+            <strong>Ken Canvas</strong> và sản xuất video hàng loạt tự động với <strong>Muse AI Batch Studio</strong>.
+          </p>
+          <div class="heroActions">
+            <a class="btnPrimary" href="#apps">Tải ứng dụng ngay</a>
+            <a class="btnGhost" href="#license">Kích hoạt / Mua License Key</a>
+          </div>
+          <div class="osDetectBar" id="osDetectBar" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="appsSection" id="apps">
+        <div class="container">
+          <div class="sectionHead">
+            <p class="sectionEyebrow">BỘ ĐÔI ỨNG DỤNG</p>
+            <h2 class="sectionTitle">Chọn ứng dụng và hệ điều hành của bạn</h2>
+            <p class="sectionDesc">
+              Cài đặt hoàn toàn trên máy cá nhân, giao diện tiếng Việt, bảo toàn dữ liệu và phiên đăng nhập ngay tại local.
+            </p>
+          </div>
+          <div class="appsGrid" id="appsGrid"></div>
+        </div>
+      </section>
+
+      <section class="workflowSection" id="workflow">
+        <div class="container">
+          <div class="sectionHead">
+            <p class="sectionEyebrow">CHỌN ĐÚNG CÔNG CỤ</p>
+            <h2 class="sectionTitle">Khi nào dùng Ken Canvas, khi nào dùng Muse AI Batch Studio?</h2>
+          </div>
+          <div class="compareGrid">
+            <article class="compareCard compareCyan">
+              <div class="compareHeader">
+                <img src="./assets/kenCanvasLogo.svg" alt="Ken Canvas" class="compareLogo" />
+                <div>
+                  <h3>Ken Canvas</h3>
+                  <span>Thiết kế phân cảnh &amp; điều khiển sáng tạo chi tiết</span>
+                </div>
+              </div>
+              <ul class="compareList">
+                <li>Dựng storyboard và kết nối node kịch bản, nhân vật, bối cảnh trên canvas vô hạn.</li>
+                <li>Dựng tiền cảnh 3D (previs mô hình trắng), chỉnh góc máy và kiểm soát từng cảnh quay.</li>
+                <li>Phối hợp nhiều model AI, ComfyUI local, trợ lý AI và giọng đọc VieNeu-TTS 48 kHz.</li>
+              </ul>
+            </article>
+
+            <article class="compareCard compareViolet">
+              <div class="compareHeader">
+                <img src="./assets/museBatchLogo.svg" alt="Muse AI Batch Studio" class="compareLogo" />
+                <div>
+                  <h3>Muse AI Batch Studio</h3>
+                  <span>Tự động hóa &amp; render hàng loạt năng suất cao</span>
+                </div>
+              </div>
+              <ul class="compareList">
+                <li>Từ một ý tưởng ngắn tự động viết kịch bản, chia cảnh, render, lồng tiếng và ghép phụ đề.</li>
+                <li>Quay vòng pool 1–6 tài khoản Muse AI với hàng đợi cuốn chiếu và tự động failover.</li>
+                <li>Phù hợp sản xuất kênh giải thích (11 phong cách) hoặc video quảng cáo 30s số lượng lớn.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="installSection" id="install">
+        <div class="container">
+          <div class="sectionHead">
+            <p class="sectionEyebrow">CÀI ĐẶT NHANH</p>
+            <h2 class="sectionTitle">Hướng dẫn cài đặt cho Windows &amp; Linux</h2>
+            <p class="sectionDesc">Chọn ứng dụng và nền tảng để xem từng bước cài đặt ngắn gọn.</p>
+          </div>
+
+          <div class="installPanel">
+            <div class="installControls">
+              <div class="tabGroup" id="installAppTabs" role="tablist" aria-label="Chọn ứng dụng"></div>
+              <div class="tabGroup" id="installOsTabs" role="tablist" aria-label="Chọn hệ điều hành">
+                <button type="button" class="tabBtn" data-os="windows" role="tab" aria-selected="false">Windows</button>
+                <button type="button" class="tabBtn" data-os="linux" role="tab" aria-selected="false">Linux (.deb)</button>
+              </div>
+            </div>
+            <div class="installBody" id="installBody"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="licenseSection" id="license">
+        <div class="container">
+          <div class="licenseCard">
+            <div class="licenseCopy">
+              <p class="sectionEyebrow">BẢN QUYỀN &amp; HỖ TRỢ</p>
+              <h2 class="sectionTitle" id="contactTitle">Kích hoạt bản quyền &amp; Hỗ trợ cài đặt</h2>
+              <p class="sectionDesc" id="contactSubtitle">
+                Cả hai ứng dụng đều hỗ trợ kích hoạt bằng License Key thương mại. Liên hệ trực tiếp để nhận key, gia hạn hoặc hỗ trợ cài đặt từ xa.
+              </p>
+              <ul class="licenseBullets">
+                <li>Kích hoạt nhanh ngay trong ứng dụng, kiểm tra trạng thái minh bạch.</li>
+                <li>Hỗ trợ duy trì hoạt động offline tạm thời theo cache local khi mất mạng.</li>
+                <li>Hỗ trợ cài đặt FFmpeg, giọng đọc và cập nhật phiên bản mới.</li>
+              </ul>
+            </div>
+            <div class="contactGrid" id="contactGrid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="siteFooter">
+      <div class="container footerInner">
+        <p id="footerCopy">© Ken Studio · Trang phát hành chính thức Ken Canvas &amp; Muse AI Batch Studio</p>
+        <p class="footerMeta">Cấu hình link tải được quản lý tập trung qua <code>downloads.json</code></p>
+      </div>
+    </footer>
+
+    <div class="toastBox" id="toastBox" role="status" aria-live="polite"></div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
