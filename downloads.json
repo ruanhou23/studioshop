@@ -39,8 +39,8 @@
       "accent": "cyan",
       "logo": "./assets/kenCanvasLogo.svg",
       "releaseTagPrefix": "kencanvas-v",
-      "version": "2.0.5",
-      "releaseDate": "2026-12-04",
+      "version": "3.1.0",
+      "releaseDate": "2026-12-05",
       "summary": "Nền tảng sáng tạo ảnh và video AI trên canvas vô hạn: viết kịch bản phân cảnh, dựng previs mô hình trắng 3D, gọi Muse AI và lồng tiếng AI tự nhiên ngay trên máy local.",
       "highlights": [
         "Canvas vô hạn nối dây kịch bản, nhân vật, bối cảnh và từng đoạn clip",
@@ -55,24 +55,24 @@
         "windows": {
           "label": "Tải cho Windows",
           "arch": "Windows 64-bit (.exe)",
-          "fileName": "kencanvas-2.0.5-Setup.exe",
-          "size": "Đang cập nhật",
-          "url": ""
+          "fileName": "kencanvas-3.1.0-Setup.exe",
+          "size": "93.0 MB",
+          "url": "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-Setup.exe"
         },
         "linux": {
           "label": "Tải cho Linux Ubuntu 24.04 (.deb)",
           "arch": "Ubuntu 24.04 / Debian x64 (.deb)",
-          "fileName": "kencanvas-2.0.5-linux-x64.deb",
-          "size": "Đang cập nhật",
-          "url": ""
+          "fileName": "kencanvas-3.1.0-linux-x64.deb",
+          "size": "130.2 MB",
+          "url": "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-linux-x64.deb"
         },
         "linuxUbuntu22": {
           "label": "Tải cho Linux Ubuntu 22.04 (.deb)",
           "arch": "Ubuntu 22.04 tương thích (.deb)",
-          "fileName": "kencanvas-2.0.5-linux-x64-ubuntu22.deb",
-          "size": "Đang cập nhật",
+          "fileName": "kencanvas-3.1.0-linux-x64-ubuntu22.deb",
+          "size": "128.9 MB",
           "optional": true,
-          "url": ""
+          "url": "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-linux-x64-ubuntu22.deb"
         }
       },
       "installSteps": {
@@ -96,44 +96,44 @@
       "accent": "violet",
       "logo": "./assets/museBatchLogo.svg",
       "releaseTagPrefix": "musebatch-v",
-      "version": "1.0.0",
-      "releaseDate": "2026-12-04",
-      "summary": "Ứng dụng chạy local giúp sản xuất video AI hàng loạt từ ý tưởng đến thành phẩm: tự viết kịch bản, chia cảnh, render đa tài khoản, nhân bản giọng đọc và xuất đủ 3 khung hình.",
+      "version": "1.0.8",
+      "releaseDate": "2026-12-05",
+      "summary": "Ứng dụng chạy local giúp sản xuất video AI hàng loạt từ ý tưởng đến thành phẩm: tự viết kịch bản, chia cảnh, render đa tài khoản, lồng tiếng AI tích hợp và xuất đủ 3 khung hình.",
       "highlights": [
         "Director 3 bước: nhập ý tưởng → tự viết kịch bản 5 phần → render & ráp phụ đề tự động",
         "11 phong cách video (Chibi, Stickman, Cyberpunk, Claymation, Anime...) dài tới 300 giây",
         "Chế độ Video quảng cáo 30s (6 cảnh × 5 giây) với 5 kiểu người dẫn",
-        "Pool 1–6 tài khoản Muse AI: hàng đợi cuốn chiếu + tự failover khi gặp lỗi",
-        "Tích hợp nhân bản giọng đọc (VoiceStudio), thư viện media & tự ghép video"
+        "Pool 1–10 tài khoản Muse AI: chạy song song nhiều luồng + tự failover khi gặp lỗi",
+        "Tích hợp lồng tiếng AI tiếng Việt, thư viện media, tự ghép video & cập nhật ngay trong app"
       ],
-      "requirements": "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 24.04 (amd64) · FFmpeg",
-      "licenseNote": "Nhập License Key dạng MB-XXXX-XXXX-XXXX-XXXX tại trang /license sau khi mở ứng dụng.",
+      "requirements": "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (amd64) · FFmpeg",
+      "licenseNote": "Nhập License Key dạng MB-XXXX-XXXX-XXXX-XXXX tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
       "downloads": {
         "windows": {
           "label": "Tải cho Windows",
           "arch": "Windows 64-bit (.zip)",
-          "fileName": "MuseAIStudio-1.0.0-win-x64.zip",
+          "fileName": "MuseAIStudio-1.0.8-win-x64.zip",
           "size": "Đang cập nhật",
           "url": ""
         },
         "linux": {
           "label": "Tải cho Linux (.deb)",
-          "arch": "Ubuntu / Debian amd64 (.deb)",
-          "fileName": "muse-ai-batch-1.0.0-linux-amd64.deb",
+          "arch": "Ubuntu / Debian 22.04+ amd64 (.deb)",
+          "fileName": "muse-ai-batch-1.0.8-linux-amd64.deb",
           "size": "Đang cập nhật",
           "url": ""
         }
       },
       "installSteps": {
         "windows": [
-          "Tải file {windowsFile} và giải nén vào một thư mục cố định.",
-          "Chạy MuseAIStudio.exe (đảm bảo máy đã có FFmpeg nếu cần ghép nối video).",
-          "Mở trình duyệt tại http://localhost:5000, nhập License Key ở mục /license và đăng nhập Muse AI."
+          "Tải file {windowsFile} và giải nén toàn bộ vào một thư mục cố định (giữ nguyên thư mục _internal đi kèm).",
+          "Chạy MuseAIStudio.exe (ứng dụng sẽ tự mở giao diện trên trình duyệt tại http://127.0.0.1:5000).",
+          "Mở mục Key & Phiên bản (/license) để nhập License Key và đăng nhập tài khoản Muse AI."
         ],
         "linux": [
           "Tải gói {linuxFile} về máy.",
-          "Chạy lệnh cài đặt bên dưới trong Terminal (tự kéo kèm ffmpeg và xdg-utils):",
-          "Mở Muse AI Batch Studio từ menu ứng dụng hoặc chạy lệnh muse-ai-batch."
+          "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới (tự cài kèm ffmpeg và xdg-utils):",
+          "Mở Muse AI Batch Studio từ menu ứng dụng hoặc chạy lệnh muse-ai-batch, sau đó nhập License Key."
         ]
       },
       "linuxCommand": "sudo apt install ./{linuxFile}"

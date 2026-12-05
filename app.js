@@ -22,8 +22,8 @@ const fallbackConfig = {
       accent: "cyan",
       logo: "./assets/kenCanvasLogo.svg",
       releaseTagPrefix: "kencanvas-v",
-      version: "2.0.5",
-      releaseDate: "2026-12-04",
+      version: "3.1.0",
+      releaseDate: "2026-12-05",
       summary: "Nền tảng sáng tạo ảnh và video AI trên canvas vô hạn: kịch bản phân cảnh, previs 3D, Muse AI và lồng tiếng AI local.",
       highlights: [
         "Canvas vô hạn nối dây kịch bản, nhân vật, bối cảnh và clip",
@@ -34,9 +34,9 @@ const fallbackConfig = {
       requirements: "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (x64) · FFmpeg",
       licenseNote: "Kích hoạt bản quyền trong Cài đặt → Bản quyền.",
       downloads: {
-        windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.exe)", fileName: "kencanvas-2.0.5-Setup.exe", size: "Đang cập nhật", url: "" },
-        linux: { label: "Tải cho Linux Ubuntu 24.04 (.deb)", arch: "Ubuntu 24.04 / Debian x64 (.deb)", fileName: "kencanvas-2.0.5-linux-x64.deb", size: "Đang cập nhật", url: "" },
-        linuxUbuntu22: { label: "Tải cho Linux Ubuntu 22.04 (.deb)", arch: "Ubuntu 22.04 tương thích (.deb)", fileName: "kencanvas-2.0.5-linux-x64-ubuntu22.deb", size: "Đang cập nhật", optional: true, url: "" },
+        windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.exe)", fileName: "kencanvas-3.1.0-Setup.exe", size: "93.0 MB", url: "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-Setup.exe" },
+        linux: { label: "Tải cho Linux Ubuntu 24.04 (.deb)", arch: "Ubuntu 24.04 / Debian x64 (.deb)", fileName: "kencanvas-3.1.0-linux-x64.deb", size: "130.2 MB", url: "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-linux-x64.deb" },
+        linuxUbuntu22: { label: "Tải cho Linux Ubuntu 22.04 (.deb)", arch: "Ubuntu 22.04 tương thích (.deb)", fileName: "kencanvas-3.1.0-linux-x64-ubuntu22.deb", size: "128.9 MB", optional: true, url: "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-linux-x64-ubuntu22.deb" },
       },
       installSteps: {
         windows: ["Tải file cài đặt {windowsFile} và chạy cài đặt.", "Mở Ken Canvas và nhập License Key."],
@@ -51,24 +51,31 @@ const fallbackConfig = {
       accent: "violet",
       logo: "./assets/museBatchLogo.svg",
       releaseTagPrefix: "musebatch-v",
-      version: "1.0.0",
-      releaseDate: "2026-12-04",
-      summary: "Công cụ chạy local giúp sản xuất video AI hàng loạt từ ý tưởng, hỗ trợ 11 phong cách và pool 1–6 tài khoản Muse AI.",
+      version: "1.0.8",
+      releaseDate: "2026-12-05",
+      summary: "Công cụ chạy local giúp sản xuất video AI hàng loạt từ ý tưởng, hỗ trợ 11 phong cách và pool 1–10 tài khoản Muse AI.",
       highlights: [
         "Director 3 bước: ý tưởng → kịch bản → render, lồng tiếng & phụ đề",
         "11 phong cách video dài tới 300 giây & chế độ quảng cáo 30s",
-        "Pool 1–6 tài khoản Muse AI kèm tự failover khi lỗi",
-        "Tích hợp nhân bản giọng đọc (VoiceStudio) và ghép video tự động",
+        "Pool 1–10 tài khoản Muse AI chạy song song kèm tự failover khi lỗi",
+        "Tích hợp lồng tiếng AI tiếng Việt, ghép video & tự cập nhật trong app",
       ],
-      requirements: "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 24.04 (amd64) · FFmpeg",
-      licenseNote: "Nhập License Key tại trang /license sau khi mở ứng dụng.",
+      requirements: "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (amd64) · FFmpeg",
+      licenseNote: "Nhập License Key tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
       downloads: {
-        windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.zip)", fileName: "MuseAIStudio-1.0.0-win-x64.zip", size: "Đang cập nhật", url: "" },
-        linux: { label: "Tải cho Linux (.deb)", arch: "Ubuntu / Debian amd64 (.deb)", fileName: "muse-ai-batch-1.0.0-linux-amd64.deb", size: "Đang cập nhật", url: "" },
+        windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.zip)", fileName: "MuseAIStudio-1.0.8-win-x64.zip", size: "Đang cập nhật", url: "" },
+        linux: { label: "Tải cho Linux (.deb)", arch: "Ubuntu / Debian 22.04+ amd64 (.deb)", fileName: "muse-ai-batch-1.0.8-linux-amd64.deb", size: "Đang cập nhật", url: "" },
       },
       installSteps: {
-        windows: ["Giải nén file {windowsFile} và chạy MuseAIStudio.exe.", "Mở http://localhost:5000 để nhập License Key."],
-        linux: ["Tải file {linuxFile} về máy.", "Chạy lệnh cài đặt bên dưới trong Terminal:"],
+        windows: [
+          "Giải nén toàn bộ file {windowsFile} (giữ nguyên thư mục _internal) và chạy MuseAIStudio.exe.",
+          "Trình duyệt tự mở tại http://127.0.0.1:5000 để nhập License Key và đăng nhập Muse AI.",
+        ],
+        linux: [
+          "Tải file {linuxFile} về máy.",
+          "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới:",
+          "Mở Muse AI Batch Studio từ menu ứng dụng hoặc chạy lệnh muse-ai-batch.",
+        ],
       },
       linuxCommand: "sudo apt install ./{linuxFile}",
     },
@@ -76,6 +83,12 @@ const fallbackConfig = {
 };
 
 let toastTimer = null;
+const installGuideState = {
+  apps: [],
+  activeAppId: "",
+  activeOs: "windows",
+  osListenersBound: false,
+};
 
 function detectUserOs() {
   const ua = (navigator.userAgent || "").toLowerCase();
@@ -383,56 +396,76 @@ function renderApps(apps, userOs) {
   }
 }
 
+function renderInstallGuidePanel() {
+  const appTabs = document.getElementById("installAppTabs");
+  const osTabs = document.getElementById("installOsTabs");
+  const body = document.getElementById("installBody");
+  const apps = installGuideState.apps;
+  if (!appTabs || !osTabs || !body || apps.length === 0) return;
+
+  const app = apps.find((item) => item.id === installGuideState.activeAppId) || apps[0];
+  installGuideState.activeAppId = app.id;
+
+  for (const btn of appTabs.querySelectorAll("button")) {
+    btn.setAttribute("aria-selected", btn.dataset.appId === app.id ? "true" : "false");
+  }
+  for (const btn of osTabs.querySelectorAll("button")) {
+    btn.setAttribute("aria-selected", btn.dataset.os === installGuideState.activeOs ? "true" : "false");
+  }
+
+  body.textContent = "";
+  const steps = app.installSteps?.[installGuideState.activeOs] || [];
+  const ol = document.createElement("ol");
+  ol.className = "installSteps";
+  for (const stepText of steps) {
+    const li = document.createElement("li");
+    li.textContent = resolvePlaceholders(stepText, app);
+    ol.appendChild(li);
+  }
+  body.appendChild(ol);
+
+  if (installGuideState.activeOs === "linux" && app.linuxCommand) {
+    const resolvedCmd = resolvePlaceholders(app.linuxCommand, app);
+    const cmdBox = document.createElement("div");
+    cmdBox.className = "commandBox";
+    const code = document.createElement("code");
+    code.textContent = resolvedCmd;
+    const copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "copyBtn";
+    copyBtn.textContent = "Sao chép";
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(resolvedCmd);
+        showToast("Đã sao chép lệnh cài đặt Linux.");
+      } catch {
+        showToast("Không sao chép tự động được, vui lòng bôi đen lệnh để copy.");
+      }
+    });
+    cmdBox.append(code, copyBtn);
+    body.appendChild(cmdBox);
+  }
+}
+
 function setupInstallGuide(apps, initialOs) {
   const appTabs = document.getElementById("installAppTabs");
   const osTabs = document.getElementById("installOsTabs");
   const body = document.getElementById("installBody");
   if (!appTabs || !osTabs || !body || apps.length === 0) return;
 
-  let activeAppId = apps[0].id;
-  let activeOs = initialOs;
-
-  function renderPanel() {
-    const app = apps.find((item) => item.id === activeAppId) || apps[0];
-    for (const btn of appTabs.querySelectorAll("button")) {
-      btn.setAttribute("aria-selected", btn.dataset.appId === app.id ? "true" : "false");
-    }
+  installGuideState.apps = apps;
+  if (!apps.some((item) => item.id === installGuideState.activeAppId)) {
+    installGuideState.activeAppId = apps[0].id;
+  }
+  if (!installGuideState.osListenersBound) {
+    installGuideState.activeOs = initialOs || "windows";
     for (const btn of osTabs.querySelectorAll("button")) {
-      btn.setAttribute("aria-selected", btn.dataset.os === activeOs ? "true" : "false");
-    }
-
-    body.textContent = "";
-    const steps = app.installSteps?.[activeOs] || [];
-    const ol = document.createElement("ol");
-    ol.className = "installSteps";
-    for (const stepText of steps) {
-      const li = document.createElement("li");
-      li.textContent = resolvePlaceholders(stepText, app);
-      ol.appendChild(li);
-    }
-    body.appendChild(ol);
-
-    if (activeOs === "linux" && app.linuxCommand) {
-      const resolvedCmd = resolvePlaceholders(app.linuxCommand, app);
-      const cmdBox = document.createElement("div");
-      cmdBox.className = "commandBox";
-      const code = document.createElement("code");
-      code.textContent = resolvedCmd;
-      const copyBtn = document.createElement("button");
-      copyBtn.type = "button";
-      copyBtn.className = "copyBtn";
-      copyBtn.textContent = "Sao chép";
-      copyBtn.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(resolvedCmd);
-          showToast("Đã sao chép lệnh cài đặt Linux.");
-        } catch {
-          showToast("Không sao chép tự động được, vui lòng bôi đen lệnh để copy.");
-        }
+      btn.addEventListener("click", () => {
+        installGuideState.activeOs = btn.dataset.os || "windows";
+        renderInstallGuidePanel();
       });
-      cmdBox.append(code, copyBtn);
-      body.appendChild(cmdBox);
     }
+    installGuideState.osListenersBound = true;
   }
 
   appTabs.textContent = "";
@@ -444,20 +477,13 @@ function setupInstallGuide(apps, initialOs) {
     btn.dataset.appId = app.id;
     btn.textContent = app.name;
     btn.addEventListener("click", () => {
-      activeAppId = app.id;
-      renderPanel();
+      installGuideState.activeAppId = app.id;
+      renderInstallGuidePanel();
     });
     appTabs.appendChild(btn);
   }
 
-  for (const btn of osTabs.querySelectorAll("button")) {
-    btn.addEventListener("click", () => {
-      activeOs = btn.dataset.os || "windows";
-      renderPanel();
-    });
-  }
-
-  renderPanel();
+  renderInstallGuidePanel();
 }
 
 function renderContact(contact) {
