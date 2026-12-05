@@ -106,7 +106,7 @@
         "Pool 1–10 tài khoản Muse AI: chạy song song nhiều luồng + tự failover khi gặp lỗi",
         "Tích hợp lồng tiếng AI tiếng Việt, thư viện media, tự ghép video & cập nhật ngay trong app"
       ],
-      "requirements": "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (amd64) · FFmpeg",
+      "requirements": "Windows 10/11 64-bit (đã kèm sẵn FFmpeg) hoặc Ubuntu/Debian 22.04+ (amd64)",
       "licenseNote": "Nhập License Key dạng MB-XXXX-XXXX-XXXX-XXXX tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
       "downloads": {
         "windows": {

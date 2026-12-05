@@ -60,7 +60,7 @@ const fallbackConfig = {
         "Pool 1–10 tài khoản Muse AI chạy song song kèm tự failover khi lỗi",
         "Tích hợp lồng tiếng AI tiếng Việt, ghép video & tự cập nhật trong app",
       ],
-      requirements: "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (amd64) · FFmpeg",
+      requirements: "Windows 10/11 64-bit (đã kèm sẵn FFmpeg) hoặc Ubuntu/Debian 22.04+ (amd64)",
       licenseNote: "Nhập License Key tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
       downloads: {
         windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.exe)", fileName: "MuseAIStudio-1.0.8-Setup.exe", size: "Đang cập nhật", url: "" },
