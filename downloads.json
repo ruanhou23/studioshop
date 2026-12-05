@@ -111,8 +111,8 @@
       "downloads": {
         "windows": {
           "label": "Tải cho Windows",
-          "arch": "Windows 64-bit (.zip)",
-          "fileName": "MuseAIStudio-1.0.8-win-x64.zip",
+          "arch": "Windows 64-bit (.exe)",
+          "fileName": "MuseAIStudio-1.0.8-Setup.exe",
           "size": "Đang cập nhật",
           "url": ""
         },
@@ -126,9 +126,9 @@
       },
       "installSteps": {
         "windows": [
-          "Tải file {windowsFile} và giải nén toàn bộ vào một thư mục cố định (giữ nguyên thư mục _internal đi kèm).",
-          "Chạy MuseAIStudio.exe (ứng dụng sẽ tự mở giao diện trên trình duyệt tại http://127.0.0.1:5000).",
-          "Mở mục Key & Phiên bản (/license) để nhập License Key và đăng nhập tài khoản Muse AI."
+          "Tải file cài đặt {windowsFile} về máy.",
+          "Chạy file cài đặt (nếu Windows SmartScreen hiện cảnh báo, chọn More info → Run anyway) để cài vào máy và tự tạo biểu tượng Desktop / Start Menu.",
+          "Mở Muse AI Batch Studio (trình duyệt tự mở tại http://127.0.0.1:5000), vào mục Key & Phiên bản (/license) nhập License Key và đăng nhập Muse AI."
         ],
         "linux": [
           "Tải gói {linuxFile} về máy.",

@@ -63,13 +63,13 @@ const fallbackConfig = {
       requirements: "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (amd64) · FFmpeg",
       licenseNote: "Nhập License Key tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
       downloads: {
-        windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.zip)", fileName: "MuseAIStudio-1.0.8-win-x64.zip", size: "Đang cập nhật", url: "" },
+        windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.exe)", fileName: "MuseAIStudio-1.0.8-Setup.exe", size: "Đang cập nhật", url: "" },
         linux: { label: "Tải cho Linux (.deb)", arch: "Ubuntu / Debian 22.04+ amd64 (.deb)", fileName: "muse-ai-batch-1.0.8-linux-amd64.deb", size: "Đang cập nhật", url: "" },
       },
       installSteps: {
         windows: [
-          "Giải nén toàn bộ file {windowsFile} (giữ nguyên thư mục _internal) và chạy MuseAIStudio.exe.",
-          "Trình duyệt tự mở tại http://127.0.0.1:5000 để nhập License Key và đăng nhập Muse AI.",
+          "Tải file cài đặt {windowsFile} về máy và chạy cài đặt.",
+          "Mở Muse AI Batch Studio từ Desktop / Start Menu (tự mở tại http://127.0.0.1:5000) để nhập License Key và đăng nhập Muse AI.",
         ],
         linux: [
           "Tải file {linuxFile} về máy.",
@@ -171,7 +171,13 @@ function applyGitHubReleases(apps, releases) {
       let matchedAsset = null;
       for (const candidate of matching) {
         const assets = Array.isArray(candidate.release.assets) ? candidate.release.assets : [];
-        matchedAsset = assets.find((asset) => matchAssetForPlatform(app.id, key, asset.name));
+        if (app.id === "museBatch" && key === "windows") {
+          matchedAsset =
+            assets.find((asset) => String(asset.name || "").toLowerCase().endsWith(".exe")) ||
+            assets.find((asset) => matchAssetForPlatform(app.id, key, asset.name));
+        } else {
+          matchedAsset = assets.find((asset) => matchAssetForPlatform(app.id, key, asset.name));
+        }
         if (matchedAsset) break;
       }
 
