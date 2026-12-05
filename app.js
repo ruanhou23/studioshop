@@ -32,7 +32,7 @@ const fallbackConfig = {
         "Lồng tiếng AI tiếng Việt 48 kHz + nhân bản giọng đọc từ mẫu 3–8 giây",
       ],
       requirements: "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (x64) · FFmpeg",
-      licenseNote: "Kích hoạt bản quyền trong Cài đặt → Bản quyền.",
+      licenseNote: "Nhập License Key v2 (KC-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX) trong Cài đặt → Bản quyền.",
       downloads: {
         windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.exe)", fileName: "kencanvas-3.1.0-Setup.exe", size: "93.0 MB", url: "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-Setup.exe" },
         linux: { label: "Tải cho Linux Ubuntu 24.04 (.deb)", arch: "Ubuntu 24.04 / Debian x64 (.deb)", fileName: "kencanvas-3.1.0-linux-x64.deb", size: "130.2 MB", url: "https://github.com/ruanhou23/studioshop/releases/download/kencanvas-v3.1.0/kencanvas-3.1.0-linux-x64.deb" },
@@ -61,7 +61,7 @@ const fallbackConfig = {
         "Tích hợp lồng tiếng AI tiếng Việt, ghép video & tự cập nhật trong app",
       ],
       requirements: "Windows 10/11 64-bit (đã kèm sẵn FFmpeg) hoặc Ubuntu/Debian 22.04+ (amd64)",
-      licenseNote: "Nhập License Key tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
+      licenseNote: "Nhập License Key v2 (MB-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX hoặc KC-...) tại mục Key & Phiên bản (/license).",
       downloads: {
         windows: { label: "Tải cho Windows", arch: "Windows 64-bit (.exe)", fileName: "MuseAIStudio-1.0.8-Setup.exe", size: "Đang cập nhật", url: "" },
         linux: { label: "Tải cho Linux (.deb)", arch: "Ubuntu / Debian 22.04+ amd64 (.deb)", fileName: "muse-ai-batch-1.0.8-linux-amd64.deb", size: "Đang cập nhật", url: "" },
@@ -79,6 +79,37 @@ const fallbackConfig = {
       },
       linuxCommand: "sudo apt install ./{linuxFile}",
     },
+    {
+      id: "asupnimeo",
+      name: "Asupnimeo",
+      badge: "Đọc Phụ Đề AI & Phiên Dịch",
+      accent: "emerald",
+      logo: "./assets/asupnimeoLogo.svg",
+      releaseTagPrefix: "asupnimeo-v",
+      version: "1.2.0",
+      releaseDate: "2026-12-06",
+      summary: "Đọc phụ đề cứng màn hình (Hardsub) & .srt/.ass thành giọng nói tiếng Việt thời gian thực trên Windows, Linux & Android — kèm Phiên dịch viên 2 chiều.",
+      highlights: [
+        "OCR 2 tầng DBNet + VieSVTR v7 (ONNX offline), tự nhận diện khung phụ đề 1 chạm",
+        "7 giọng Piper tiếng Việt offline + 5 Preset Cloud Studio BYOK & dịch song ngữ",
+        "Đọc trực tiếp file .srt/.ass 0% CPU OCR & Audio Ducking cố định theo app chọn",
+        "Android v1.2: Phiên dịch viên 2 chiều, Đối mặt 180° & bắt âm thanh ứng dụng",
+      ],
+      requirements: "Windows 10/11 (x64), Linux X11 (x64) hoặc Android 8.0+ (API 26–35)",
+      licenseNote: "Nhập License Key v2 (AS-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX hoặc KC-...) tại màn hình khởi động.",
+      downloads: {
+        windows: { label: "Tải cho Windows (Desktop v1.1.0)", arch: "Windows 64-bit (.exe)", fileName: "Asupnimeo.Desktop_1.1.0_x64-setup.exe", size: "3.4 MB", url: "" },
+        linux: { label: "Tải cho Linux (.deb · Desktop v1.1.0)", arch: "Ubuntu / Debian x64 (.deb)", fileName: "Asupnimeo.Desktop_1.1.0_amd64.deb", size: "5.4 MB", url: "" },
+        linuxAppImage: { label: "Tải Linux AppImage (Desktop v1.1.0)", arch: "Linux x64 (.AppImage)", fileName: "Asupnimeo.Desktop_1.1.0_amd64.AppImage", size: "80.0 MB", optional: true, url: "" },
+        android: { label: "Tải cho Android (.apk · v1.2.0)", arch: "Android 8.0+ (APK ký số)", fileName: "Asupnimeo-1.2.0-android.apk", size: "Đang cập nhật bản ký số", url: "" },
+      },
+      installSteps: {
+        windows: ["Tải file {windowsFile} và chạy cài đặt.", "Mở Asupnimeo Desktop và nhập License Key v2."],
+        linux: ["Tải gói {linuxFile} về máy.", "Chạy lệnh cài đặt bên dưới trong Terminal:"],
+        android: ["Tải file {androidFile} về điện thoại Android 8.0+.", "Cài APK, nhập License Key v2 và cấp quyền Overlay / Chụp màn hình."],
+      },
+      linuxCommand: "sudo apt install ./{linuxFile}",
+    },
   ],
 };
 
@@ -92,8 +123,9 @@ const installGuideState = {
 
 function detectUserOs() {
   const ua = (navigator.userAgent || "").toLowerCase();
+  if (ua.includes("android")) return "android";
   if (ua.includes("win")) return "windows";
-  if (ua.includes("linux") && !ua.includes("android")) return "linux";
+  if (ua.includes("linux")) return "linux";
   return "windows";
 }
 
@@ -137,6 +169,12 @@ function matchAssetForPlatform(appId, platformKey, assetName) {
   if (appId === "museBatch") {
     if (platformKey === "windows") return lower.endsWith(".zip") || lower.endsWith(".exe");
     if (platformKey === "linux") return lower.endsWith(".deb");
+  }
+  if (appId === "asupnimeo") {
+    if (platformKey === "windows") return lower.endsWith(".exe") || lower.endsWith(".msi");
+    if (platformKey === "linux") return lower.endsWith(".deb");
+    if (platformKey === "linuxAppImage") return lower.endsWith(".appimage");
+    if (platformKey === "android") return lower.endsWith(".apk") && !lower.includes("unsigned");
   }
   return false;
 }
@@ -214,9 +252,11 @@ function resolvePlaceholders(text, app) {
     (isSafeUrl(app.downloads?.linuxUbuntu22?.url) && app.downloads?.linuxUbuntu22?.fileName) ||
     app.downloads?.linux?.fileName ||
     "";
+  const androidFile = app.downloads?.android?.fileName || "";
   return String(text || "")
     .replaceAll("{windowsFile}", winFile)
     .replaceAll("{linuxFile}", linuxFile)
+    .replaceAll("{androidFile}", androidFile)
     .replaceAll("{version}", app.version || "");
 }
 
@@ -233,7 +273,12 @@ function showToast(message) {
 
 function createDownloadControl(app, platformKey, item, isRecommended) {
   const ready = isSafeUrl(item.url);
-  const accentClass = app.accent === "violet" ? "accentViolet" : "accentCyan";
+  const accentClass =
+    app.accent === "violet"
+      ? "accentViolet"
+      : app.accent === "emerald"
+        ? "accentEmerald"
+        : "accentCyan";
   const el = document.createElement(ready ? "a" : "button");
   el.className = [
     "downloadBtn",
@@ -320,7 +365,13 @@ function renderApps(apps, userOs) {
 
   for (const app of apps) {
     const card = document.createElement("article");
-    card.className = `appCard ${app.accent === "violet" ? "appCardViolet" : "appCardCyan"}`;
+    const cardAccent =
+      app.accent === "violet"
+        ? "appCardViolet"
+        : app.accent === "emerald"
+          ? "appCardEmerald"
+          : "appCardCyan";
+    card.className = `appCard ${cardAccent}`;
 
     const header = document.createElement("div");
     header.className = "appCardHeader";
@@ -372,7 +423,7 @@ function renderApps(apps, userOs) {
 
     const downloadBlock = document.createElement("div");
     downloadBlock.className = "downloadBlock";
-    const platforms = ["windows", "linux", "linuxUbuntu22"];
+    const platforms = ["windows", "linux", "linuxUbuntu22", "linuxAppImage", "android"];
     const hasUbuntu24Ready = isSafeUrl(app.downloads?.linux?.url);
     for (const key of platforms) {
       const item = app.downloads?.[key];
@@ -380,6 +431,7 @@ function renderApps(apps, userOs) {
       if (item.optional && !isSafeUrl(item.url)) continue;
       const isRec =
         (userOs === "windows" && key === "windows") ||
+        (userOs === "android" && key === "android") ||
         (userOs === "linux" && ((key === "linux" && hasUbuntu24Ready) || (key === "linuxUbuntu22" && !hasUbuntu24Ready) || (key === "linux" && !isSafeUrl(app.downloads?.linuxUbuntu22?.url))));
       downloadBlock.appendChild(createDownloadControl(app, key, item, isRec));
     }
@@ -412,11 +464,19 @@ function renderInstallGuidePanel() {
   const app = apps.find((item) => item.id === installGuideState.activeAppId) || apps[0];
   installGuideState.activeAppId = app.id;
 
+  const availableOs = Object.keys(app.installSteps || {}).filter((k) => Array.isArray(app.installSteps[k]) && app.installSteps[k].length > 0);
+  if (availableOs.length > 0 && !availableOs.includes(installGuideState.activeOs)) {
+    installGuideState.activeOs = availableOs[0];
+  }
+
   for (const btn of appTabs.querySelectorAll("button")) {
     btn.setAttribute("aria-selected", btn.dataset.appId === app.id ? "true" : "false");
   }
   for (const btn of osTabs.querySelectorAll("button")) {
-    btn.setAttribute("aria-selected", btn.dataset.os === installGuideState.activeOs ? "true" : "false");
+    const osKey = btn.dataset.os || "";
+    const supported = availableOs.includes(osKey);
+    btn.hidden = !supported;
+    btn.setAttribute("aria-selected", supported && osKey === installGuideState.activeOs ? "true" : "false");
   }
 
   body.textContent = "";
@@ -575,12 +635,13 @@ async function bootstrap() {
     if (span) span.textContent = config.brand.announcement;
   }
   if (footerCopy && config.brand?.name) {
-    footerCopy.textContent = `© ${new Date().getFullYear()} ${config.brand.name} · Ken Canvas & Muse AI Batch Studio`;
+    footerCopy.textContent = `© ${new Date().getFullYear()} ${config.brand.name} · Ken Canvas, Muse AI Batch Studio & Asupnimeo`;
   }
   if (osDetectBar) {
     const pill = document.createElement("span");
     pill.className = "osDetectPill";
-    pill.textContent = `Hệ điều hành phát hiện: ${userOs === "linux" ? "Linux (.deb)" : "Windows 64-bit"} — đã đánh dấu nút tải phù hợp`;
+    const osLabel = userOs === "android" ? "Android (.apk)" : userOs === "linux" ? "Linux (.deb)" : "Windows 64-bit";
+    pill.textContent = `Hệ điều hành phát hiện: ${osLabel} — đã đánh dấu nút tải phù hợp`;
     osDetectBar.appendChild(pill);
   }
 

@@ -4,12 +4,12 @@
   },
   "brand": {
     "name": "Ken Studio",
-    "tagline": "Bộ công cụ sáng tạo & sản xuất video AI chạy trực tiếp trên máy của bạn",
-    "announcement": "Tự động đồng bộ phiên bản mới nhất cho Windows & Linux (.deb)"
+    "tagline": "Bộ ba công cụ AI sáng tạo video, dựng hàng loạt & đọc phụ đề / phiên dịch thời gian thực chạy trực tiếp trên thiết bị của bạn",
+    "announcement": "Tự động đồng bộ phiên bản mới nhất cho Windows, Linux (.deb / .AppImage) & Android (.apk) · Chuẩn License Key v2"
   },
   "contact": {
     "title": "Kích hoạt bản quyền & Hỗ trợ cài đặt",
-    "subtitle": "Cả hai ứng dụng đều dùng chung hệ thống License Key thương mại. Liên hệ để nhận key dùng thử, gia hạn hoặc hỗ trợ kỹ thuật trực tiếp.",
+    "subtitle": "Cả ba ứng dụng đều dùng chung hệ thống License Key v2 thương mại (chữ ký số Ed25519 + mã kiểm tra 125-bit, tương thích ngược key v1 cũ). Liên hệ để nhận key dùng thử, gia hạn hoặc hỗ trợ kỹ thuật trực tiếp.",
     "zalo": {
       "label": "Zalo hỗ trợ & Mua Key",
       "value": "Đang cập nhật link Zalo QR / nhóm hỗ trợ",
@@ -50,7 +50,7 @@
         "Trợ lý AI hỗ trợ MCP/A2A, tự do gắn API ngoài hoặc ComfyUI local"
       ],
       "requirements": "Windows 10/11 (64-bit) hoặc Ubuntu/Debian 22.04+ (x64) · FFmpeg",
-      "licenseNote": "Kích hoạt bản quyền ngay trong màn hình khởi động hoặc Cài đặt → Bản quyền.",
+      "licenseNote": "Nhập License Key v2 (KC-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX, hỗ trợ cả key v1 cũ) ngay tại màn hình khởi động hoặc Cài đặt → Bản quyền.",
       "downloads": {
         "windows": {
           "label": "Tải cho Windows",
@@ -79,12 +79,12 @@
         "windows": [
           "Tải file cài đặt {windowsFile} về máy.",
           "Chạy file cài đặt (nếu Windows SmartScreen hiện cảnh báo, chọn More info → Run anyway).",
-          "Mở Ken Canvas, nhập License Key và đăng nhập tài khoản Muse AI trong phần Cài đặt."
+          "Mở Ken Canvas, nhập License Key v2 (KC-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX) và đăng nhập tài khoản Muse AI trong phần Cài đặt."
         ],
         "linux": [
           "Tải gói {linuxFile} phù hợp phiên bản Ubuntu/Debian của bạn về máy.",
           "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới:",
-          "Mở Ken Canvas từ menu ứng dụng (hoặc chạy từ terminal) và nhập License Key."
+          "Mở Ken Canvas từ menu ứng dụng (hoặc chạy từ terminal) và nhập License Key v2."
         ]
       },
       "linuxCommand": "sudo apt install ./{linuxFile}"
@@ -107,7 +107,7 @@
         "Tích hợp lồng tiếng AI tiếng Việt, thư viện media, tự ghép video & cập nhật ngay trong app"
       ],
       "requirements": "Windows 10/11 64-bit (đã kèm sẵn FFmpeg) hoặc Ubuntu/Debian 22.04+ (amd64)",
-      "licenseNote": "Nhập License Key dạng MB-XXXX-XXXX-XXXX-XXXX tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
+      "licenseNote": "Nhập License Key v2 (MB-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX hoặc KC-..., tương thích ngược mã v1 cũ) tại mục Key & Phiên bản (/license).",
       "downloads": {
         "windows": {
           "label": "Tải cho Windows",
@@ -128,12 +128,81 @@
         "windows": [
           "Tải file cài đặt {windowsFile} về máy.",
           "Chạy file cài đặt (nếu Windows SmartScreen hiện cảnh báo, chọn More info → Run anyway) để cài vào máy và tự tạo biểu tượng Desktop / Start Menu.",
-          "Mở Muse AI Batch Studio (trình duyệt tự mở tại http://127.0.0.1:5000), vào mục Key & Phiên bản (/license) nhập License Key và đăng nhập Muse AI."
+          "Mở Muse AI Batch Studio (trình duyệt tự mở tại http://127.0.0.1:5000), vào mục Key & Phiên bản (/license) nhập License Key v2 và đăng nhập Muse AI."
         ],
         "linux": [
           "Tải gói {linuxFile} về máy.",
           "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới (tự cài kèm ffmpeg và xdg-utils):",
-          "Mở Muse AI Batch Studio từ menu ứng dụng hoặc chạy lệnh muse-ai-batch, sau đó nhập License Key."
+          "Mở Muse AI Batch Studio từ menu ứng dụng hoặc chạy lệnh muse-ai-batch, sau đó nhập License Key v2."
+        ]
+      },
+      "linuxCommand": "sudo apt install ./{linuxFile}"
+    },
+    {
+      "id": "asupnimeo",
+      "name": "Asupnimeo",
+      "badge": "Đọc Phụ Đề AI & Phiên Dịch",
+      "accent": "emerald",
+      "logo": "./assets/asupnimeoLogo.svg",
+      "releaseTagPrefix": "asupnimeo-v",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-06",
+      "summary": "Ứng dụng đọc phụ đề cứng màn hình (Hardsub) & phụ đề .srt/.ass thành giọng nói tiếng Việt thời gian thực trên Windows, Linux và Android — kèm Phiên dịch viên tức thì 2 chiều (Android v1.2).",
+      "highlights": [
+        "OCR 2 tầng DBNet + VieSVTR v7 (ONNX offline): bắt phụ đề phim, anime, YouTube, game với 1-Click Auto-Detect",
+        "7 giọng Piper AI tiếng Việt offline (~80ms/câu) + EQ phòng thu & 5 Preset Cloud Studio BYOK",
+        "Dịch ngữ cảnh 5 câu & phụ đề nổi song ngữ + đọc trực tiếp file .srt/.ass 0% CPU OCR",
+        "Audio Ducking cố định theo từng app chọn, hàng đợi FIFO chặt không chồng tiếng",
+        "Android v1.2: Phiên dịch viên 2 chiều, chế độ Đối mặt 180° & nghe âm thanh ứng dụng (Android 10+)"
+      ],
+      "requirements": "Windows 10/11 (x64), Linux X11 (Ubuntu/Debian x64) hoặc Android 8.0+ (API 26–35)",
+      "licenseNote": "Nhập License Key v2 (AS-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX hoặc KC-...) ngay tại màn hình khóa khởi động (bảo vệ Ed25519 + AES-256-GCM).",
+      "downloads": {
+        "windows": {
+          "label": "Tải cho Windows (Desktop v1.1.0)",
+          "arch": "Windows 64-bit (.exe)",
+          "fileName": "Asupnimeo.Desktop_1.1.0_x64-setup.exe",
+          "size": "3.4 MB",
+          "url": ""
+        },
+        "linux": {
+          "label": "Tải cho Linux (.deb · Desktop v1.1.0)",
+          "arch": "Ubuntu / Debian x64 (.deb)",
+          "fileName": "Asupnimeo.Desktop_1.1.0_amd64.deb",
+          "size": "5.4 MB",
+          "url": ""
+        },
+        "linuxAppImage": {
+          "label": "Tải Linux AppImage (Desktop v1.1.0)",
+          "arch": "Linux x64 (.AppImage)",
+          "fileName": "Asupnimeo.Desktop_1.1.0_amd64.AppImage",
+          "size": "80.0 MB",
+          "optional": true,
+          "url": ""
+        },
+        "android": {
+          "label": "Tải cho Android (.apk · v1.2.0)",
+          "arch": "Android 8.0+ (APK ký số)",
+          "fileName": "Asupnimeo-1.2.0-android.apk",
+          "size": "Đang cập nhật bản ký số",
+          "url": ""
+        }
+      },
+      "installSteps": {
+        "windows": [
+          "Tải file cài đặt {windowsFile} về máy.",
+          "Chạy file cài đặt (nếu Windows SmartScreen hiện cảnh báo, chọn More info → Run anyway).",
+          "Mở Asupnimeo Desktop, nhập License Key v2 (AS-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX), bấm Tự tìm khung phụ đề và bắt đầu đọc."
+        ],
+        "linux": [
+          "Tải gói {linuxFile} về máy (dùng phiên đăng nhập X11 / Xorg trên Ubuntu/Mint).",
+          "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới:",
+          "Mở Asupnimeo Desktop từ menu ứng dụng và nhập License Key v2 để kích hoạt."
+        ],
+        "android": [
+          "Tải file {androidFile} về điện thoại Android (Android 8.0 trở lên).",
+          "Mở file APK và cho phép cài đặt từ nguồn không xác định nếu hệ thống hỏi.",
+          "Mở Asupnimeo, nhập License Key v2 để kích hoạt, sau đó cấp quyền Hiển thị trên ứng dụng khác (Overlay) và Chụp màn hình / Micro."
         ]
       },
       "linuxCommand": "sudo apt install ./{linuxFile}"
