@@ -9,7 +9,7 @@
   },
   "contact": {
     "title": "Kích hoạt bản quyền & Hỗ trợ cài đặt",
-    "subtitle": "Cả ba ứng dụng đều dùng chung hệ thống License Key v2 thương mại (chữ ký số Ed25519 + mã kiểm tra 125-bit, tương thích ngược key v1 cũ). Liên hệ để nhận key dùng thử, gia hạn hoặc hỗ trợ kỹ thuật trực tiếp.",
+    "subtitle": "Cả ba ứng dụng đều dùng chung hệ thống License Key v2 thương mại. Liên hệ để nhận key hoặc hỗ trợ kỹ thuật.",
     "zalo": {
       "label": "Zalo hỗ trợ & Mua Key",
       "value": "Đang cập nhật link Zalo QR / nhóm hỗ trợ",
@@ -107,7 +107,7 @@
         "Tích hợp lồng tiếng AI tiếng Việt, thư viện media, tự ghép video & cập nhật ngay trong app"
       ],
       "requirements": "Windows 10/11 64-bit (đã kèm sẵn FFmpeg) hoặc Ubuntu/Debian 22.04+ (amd64)",
-      "licenseNote": "Nhập License Key v2 (MB-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX hoặc KC-..., tương thích ngược mã v1 cũ) tại mục Key & Phiên bản (/license).",
+      "licenseNote": "Nhập License Key v2 (định dạng key mới: 5 nhóm 5 ký tự) tại mục Key & Phiên bản (/license) sau khi mở ứng dụng.",
       "downloads": {
         "windows": {
           "label": "Tải cho Windows",
@@ -141,71 +141,63 @@
     {
       "id": "asupnimeo",
       "name": "Asupnimeo",
-      "badge": "Đọc Phụ Đề AI & Phiên Dịch",
-      "accent": "emerald",
-      "logo": "./assets/asupnimeoLogo.svg",
+      "badge": "Đọc phụ đề thành tiếng",
+      "accent": "cyan",
+      "logo": "./assets/kenCanvasLogo.svg",
       "releaseTagPrefix": "asupnimeo-v",
       "version": "1.2.0",
       "releaseDate": "2026-12-06",
-      "summary": "Ứng dụng đọc phụ đề cứng màn hình (Hardsub) & phụ đề .srt/.ass thành giọng nói tiếng Việt thời gian thực trên Windows, Linux và Android — kèm Phiên dịch viên tức thì 2 chiều (Android v1.2).",
+      "summary": "Ứng dụng desktop và Android đọc phụ đề thành tiếng: chụp màn hình, nhận diện chữ bằng OCR ngay trên máy và đọc bằng giọng tiếng Việt.",
       "highlights": [
-        "OCR 2 tầng DBNet + VieSVTR v7 (ONNX offline): bắt phụ đề phim, anime, YouTube, game với 1-Click Auto-Detect",
-        "7 giọng Piper AI tiếng Việt offline (~80ms/câu) + EQ phòng thu & 5 Preset Cloud Studio BYOK",
-        "Dịch ngữ cảnh 5 câu & phụ đề nổi song ngữ + đọc trực tiếp file .srt/.ass 0% CPU OCR",
-        "Audio Ducking cố định theo từng app chọn, hàng đợi FIFO chặt không chồng tiếng",
-        "Android v1.2: Phiên dịch viên 2 chiều, chế độ Đối mặt 180° & nghe âm thanh ứng dụng (Android 10+)"
+        "Chụp màn hình bất kỳ video nào và đọc phụ đề thành tiếng",
+        "4 vùng đọc tùy chỉnh, lọc theo màu chữ phụ đề",
+        "OCR offline ngay trên máy (2 model tiếng Việt nhúng sẵn)",
+        "Giọng đọc tiếng Việt hệ thống, tốc độ 0.5–2x"
       ],
-      "requirements": "Windows 10/11 (x64), Linux X11 (Ubuntu/Debian x64) hoặc Android 8.0+ (API 26–35)",
-      "licenseNote": "Nhập License Key v2 (AS-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX hoặc KC-...) ngay tại màn hình khóa khởi động (bảo vệ Ed25519 + AES-256-GCM).",
+      "requirements": "Windows 10/11 64-bit, Ubuntu/Debian 22.04+ (amd64) hoặc Android",
+      "licenseNote": "Nhập License Key v2 trong ứng dụng (định dạng key mới: 5 nhóm 5 ký tự).",
       "downloads": {
         "windows": {
-          "label": "Tải cho Windows (Desktop v1.1.0)",
+          "label": "Tải cho Windows",
           "arch": "Windows 64-bit (.exe)",
           "fileName": "Asupnimeo.Desktop_1.1.0_x64-setup.exe",
           "size": "3.4 MB",
           "url": ""
         },
         "linux": {
-          "label": "Tải cho Linux (.deb · Desktop v1.1.0)",
-          "arch": "Ubuntu / Debian x64 (.deb)",
+          "label": "Tải cho Linux (.deb)",
+          "arch": "Ubuntu / Debian 22.04+ amd64 (.deb)",
           "fileName": "Asupnimeo.Desktop_1.1.0_amd64.deb",
           "size": "5.4 MB",
           "url": ""
         },
         "linuxAppImage": {
-          "label": "Tải Linux AppImage (Desktop v1.1.0)",
+          "label": "Tải cho Linux (.AppImage)",
           "arch": "Linux x64 (.AppImage)",
           "fileName": "Asupnimeo.Desktop_1.1.0_amd64.AppImage",
           "size": "80.0 MB",
-          "optional": true,
           "url": ""
         },
         "android": {
-          "label": "Tải cho Android (.apk · v1.2.0)",
-          "arch": "Android 8.0+ (APK ký số)",
+          "label": "Tải cho Android (.apk)",
+          "arch": "Android (.apk)",
           "fileName": "Asupnimeo-1.2.0-android.apk",
-          "size": "Đang cập nhật bản ký số",
+          "size": "106.0 MB",
           "url": ""
         }
       },
       "installSteps": {
         "windows": [
-          "Tải file cài đặt {windowsFile} về máy.",
-          "Chạy file cài đặt (nếu Windows SmartScreen hiện cảnh báo, chọn More info → Run anyway).",
-          "Mở Asupnimeo Desktop, nhập License Key v2 (AS-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXX), bấm Tự tìm khung phụ đề và bắt đầu đọc."
+          "Tải file cài đặt {windowsFile} về máy và chạy cài đặt.",
+          "Mở Asupnimeo và nhập License Key."
         ],
         "linux": [
-          "Tải gói {linuxFile} về máy (dùng phiên đăng nhập X11 / Xorg trên Ubuntu/Mint).",
+          "Tải file {linuxFile} về máy.",
           "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới:",
-          "Mở Asupnimeo Desktop từ menu ứng dụng và nhập License Key v2 để kích hoạt."
+          "Mở Asupnimeo từ menu ứng dụng và nhập License Key."
         ],
-        "android": [
-          "Tải file {androidFile} về điện thoại Android (Android 8.0 trở lên).",
-          "Mở file APK và cho phép cài đặt từ nguồn không xác định nếu hệ thống hỏi.",
-          "Mở Asupnimeo, nhập License Key v2 để kích hoạt, sau đó cấp quyền Hiển thị trên ứng dụng khác (Overlay) và Chụp màn hình / Micro."
-        ]
-      },
-      "linuxCommand": "sudo apt install ./{linuxFile}"
+        "linuxCommand": "sudo apt install ./{linuxFile}"
+      }
     }
   ]
 }
