@@ -457,8 +457,8 @@ function renderInstallGuidePanel() {
     ol.appendChild(li);
   }
   body.appendChild(ol);
-  if (installGuideState.activeOs === "linux" && app.linuxCommand) {
-    const resolvedCmd = resolvePlaceholders(app.linuxCommand, app);
+  if (installGuideState.activeOs === "linux" && (app.linuxCommand || app.installSteps?.linuxCommand)) {
+    const resolvedCmd = resolvePlaceholders(app.linuxCommand || app.installSteps?.linuxCommand, app);
     const cmdBox = document.createElement("div");
     cmdBox.className = "commandBox";
     const code = document.createElement("code");
