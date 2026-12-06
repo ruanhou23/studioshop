@@ -195,9 +195,9 @@
           "Tải file {linuxFile} về máy.",
           "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới:",
           "Mở Asupnimeo từ menu ứng dụng và nhập License Key."
-        ],
-        "linuxCommand": "sudo apt install ./{linuxFile}"
-      }
+        ]
+      },
+    "linuxCommand": "sudo apt install ./{linuxFile}"
     }
   ]
 }
