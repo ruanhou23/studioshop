@@ -76,7 +76,7 @@ const fallbackConfig = {
           "Mở Muse AI Batch Studio từ Desktop / Start Menu (tự mở tại http://127.0.0.1:5000) để nhập License Key và đăng nhập Muse AI.",
         ],
         linux: [
-          "Tải gói {linuxFile} về máy.",
+          "Tải file {linuxFile} về máy.",
           "Mở Terminal tại thư mục chứa file và chạy lệnh cài đặt bên dưới:",
           "Mở Muse AI Batch Studio từ menu ứng dụng hoặc chạy lệnh muse-ai-batch.",
         ],
@@ -434,7 +434,7 @@ function renderInstallGuidePanel() {
   if (!appTabs || !osTabs || !body || apps.length === 0) return;
   const app = apps.find((item) => item.id === installGuideState.activeAppId) || apps[0];
   installGuideState.activeAppId = app.id;
-  const availableOs = Object.keys(app.installSteps || {}).filter((k) => Array.isArray(app.installSteps[k]));
+  const availableOs = Object.keys(app.installSteps || {}).filter((k) => Array.isArray(app.installSteps[k]) && app.installSteps[k].length > 0);
   if (availableOs.length > 0 && !availableOs.includes(installGuideState.activeOs)) {
     installGuideState.activeOs = availableOs[0];
   }
@@ -596,7 +596,7 @@ async function bootstrap() {
   if (osDetectBar) {
     const pill = document.createElement("span");
     pill.className = "osDetectPill";
-    const osLabel = userOs === "android" ? "Android (.apk)" : userOs === "linux" ? "Linux (.deb)" : "Windows (.exe)";
+    const osLabel = userOs === "android" ? "Android (.apk)" : userOs === "linux" ? "Linux (.deb)" : "Windows 64-bit";
     pill.textContent = `Hệ điều hành phát hiện: ${osLabel} — đã đánh dấu nút tải phù hợp`;
     osDetectBar.appendChild(pill);
   }
