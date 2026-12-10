@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "Asupnimeo Desktop v1.3.0 — hỗ trợ tự cập nhật có xác thực chữ ký số (.sig).",
-  "pub_date": "2026-12-06T18:58:58.054Z",
+  "version": "1.4.0",
+  "notes": "Asupnimeo Desktop v1.4.0 — hỗ trợ tự cập nhật có xác thực chữ ký số (.sig).",
+  "pub_date": "2026-12-10T05:45:29.844Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVhHc0JmVTMxUjFaaTNyMmxJc0M3cWw2S0EycVp2TmRFWit1ckhJOUR0WG5YcFBzMmtjYUlwRmdxUkF3SHFsV1dZMXZnL2pNc1UxenBPdGVqdHU1dTFXUHdpYlVxTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgzNTE2CWZpbGU6QXN1cG5pbWVvIERlc2t0b3BfMS4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCmwvT2pLYzZIUmg1dFpjZ0lQSkNZdnJra1JCNmI5U2Z4ak8va3RiL3FtajZ1cUVxeFRoRE8rb3NzcnNibHgzZTJNYituMDF5M1FWdWVYVlJlSkhIMER3PT0K",
-      "url": "https://github.com/ruanhou23/studioshop/releases/download/asupnimeo-v1.3.0/Asupnimeo.Desktop_1.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVhHc0JmVTMxUjNwM2hBTzFxUTlIcjI4cnpITE1HempZVTlsbURWVExpSVluUEJKdVZBSTBtaHdUaU9uM1I5aWgzOUJIK3J6NERPNjBYZHVCMEtSd1V5aVZrZEw4NkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgxNTA5CWZpbGU6VE1GbGltIERlc2t0b3BfMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wClY2ZWVmYnRET2MzQ25tUFN0cUp2ZGZDVU5hY2tWOEtHdDhpQkxoSmRubkg5VzhkSlVxZzF6QlczZE11bFlQUkpvZkt1TGcxT0R1ZUJNRENpUVNSTkNBPT0K",
+      "url": "https://github.com/ruanhou23/studioshop/releases/download/asupnimeo-v1.4.0/TMFlim.Desktop_1.4.0_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVhHc0JmVTMxUjdySlRXRTlUWWRVYjNQV3lSbmVkOEU0R0loemVnS3hJTlQ3R0ZMOUtySzlpUTVvK1I3S0FHZUhKZWdqQkVWSjZjTmc4NWM4YXNpSHJGM3JCTDJaU1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgzMzU0CWZpbGU6QXN1cG5pbWVvIERlc2t0b3BfMS4zLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjMuMApvZHEyTnM1NnIxNTJQUGp1cG84QisybFNiZjhXVFVESVI0VG5zMUpMOUx6VnVLNXl5a1U1bDNMVWNwUThNVU02NFlGSnlaY3ZMV1JkQm5SajY0REZBQT09Cg==",
-      "url": "https://github.com/ruanhou23/studioshop/releases/download/asupnimeo-v1.3.0/Asupnimeo.Desktop_1.3.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVhHc0JmVTMxUjZFc1d2OHBRNEVlQ1RWODFhLzVmM09rL1pncHhFbkZ3azlHM05BT1pRUDJTZnZ4SC9XNERXZnM2UmtlRVFHUS8yUlRsb1Zua201c3lpWTcwYkcrMGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgxMzA5CWZpbGU6VE1GbGltIERlc2t0b3BfMS40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjQuMApNV1dKTXRKU3RoWktXeklNbTA0TmhZUnVXK3V3ekpvRHFOL3V5SVNtVGQzL0tPWksvZ3ZhZGc2RGovLzV4YjdOSVZuRmc0UXcwSnpoRDEvUVA2QnBDUT09Cg==",
+      "url": "https://github.com/ruanhou23/studioshop/releases/download/asupnimeo-v1.4.0/TMFlim.Desktop_1.4.0_amd64.AppImage"
     }
   }
 }
